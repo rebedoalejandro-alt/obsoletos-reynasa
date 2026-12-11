@@ -58,5 +58,17 @@
   "reentUd": 2907,
   "reentEur": 10981.17,
   "fuente": "Sage X3 · ZCON13 al cierre del 08.12.2026 y ZDL25 del 01.08.2026 al 08.12.2026"
+ },
+ {
+  "fecha": "2026-12-10",
+  "ud": 254592.59,
+  "eur": 885683.84,
+  "vendidoUd": 32405.55,
+  "vendidoEur": 336900.97,
+  "otrasUd": 26987.6,
+  "otrasEur": 135577.34,
+  "reentUd": 3068,
+  "reentEur": 10964.36,
+  "fuente": "Sage X3 · ZCON13 al cierre del 10.12.2026 y ZDL25 del 01.08.2026 al 10.12.2026"
  }
 ]
